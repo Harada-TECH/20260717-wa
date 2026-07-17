@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>演習：いいねボタン</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>❤️ いいねボタン</h1>
+
+    <div
+      class="like-area"
+      tabindex="0"
+      @keydown.space.prevent="addLike"
+    >
+      <p>ここをクリックしてからスペースキーを押してください</p>
+      <p class="count">❤️ {{ likes }}</p>
+    </div>
+
+    <p v-if="message">{{ message }}</p>
+  </div>
+  
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

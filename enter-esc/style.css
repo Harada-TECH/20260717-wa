@@ -1,0 +1,14 @@
+@charset "utf-8";
+
+* {
+  box-sizing: border-box;
+}
+
+input {
+  width: 240px;
+  padding: 8px;
+}
+
+p {
+  margin-top: 16px;
+}

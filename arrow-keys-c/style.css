@@ -1,0 +1,29 @@
+@charset "utf-8";
+
+.stage {
+  position: relative;
+  width: 600px;
+  height: 400px;
+  border: 3px solid #333;
+  background-color: #e5e5e5;
+  overflow: hidden;
+  outline: none;
+}
+
+.stage:focus {
+  border-color: #42b883;
+  box-shadow: 0 0 10px rgba(66, 184, 131, .5);
+}
+
+.player {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 64px;
+  transition: all .1s;
+}
+
+/* 左右向き変更 */
+.reverse {
+  transform: scaleX(-1);
+}

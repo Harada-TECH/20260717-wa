@@ -1,0 +1,17 @@
+@charset "utf-8";
+
+.like-area {
+  width: 400px;
+  padding: 40px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.like-area:focus {
+  border-color: #ff6b81;
+  outline: none;
+  box-shadow: 0 0 10px rgba(255, 107, 129, .4);
+}

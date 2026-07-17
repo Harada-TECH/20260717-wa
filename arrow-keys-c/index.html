@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>演習：キャラクター移動</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>🎮 キャラクター移動</h1>
+
+    <p>エリアをクリックしてから矢印キーを押してください</p>
+
+    <div
+      class="stage"
+      tabindex="0"
+      @keydown.left.prevent="moveLeft"
+      @keydown.right.prevent="moveRight"
+      @keydown.up.prevent="moveUp"
+      @keydown.down.prevent="moveDown"
+    >
+      <img
+        src="player.png"
+        alt="プレイヤー"
+        class="player"
+        :class="{ reverse: direction === 'left' }"
+        :style="{
+          left: x + 'px',
+          top: y + 'px'
+        }"
+      >
+    </div>
+
+    <p>座標：X {{ x }} / Y {{ y }}</p>
+  </div>
+  
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

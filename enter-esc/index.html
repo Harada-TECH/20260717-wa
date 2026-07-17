@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>演習：ショートカットキー</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>ショートカットキー</h1>
+
+    <p>Enterキーを押すと一時保存され、escキーを押すと取り消されます。</p>
+
+    <p>
+      <input
+        type="text"
+        placeholder="文字を入力"
+        v-model="text"
+        @keyup.enter="save"
+        @keyup.esc="clear"
+      >
+    </p>
+
+    <p>{{ message }}</p>
+  </div>
+  
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
